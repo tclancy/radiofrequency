@@ -1,4 +1,4 @@
-# RF Automation Toolkit — Claude Context
+# RF Automation Toolkit — Agent Context
 
 ## What This Project Is
 
