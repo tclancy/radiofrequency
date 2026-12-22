@@ -74,4 +74,4 @@ side (repeat count, range, interference), not a code bug.
 - If the device belongs in the PWA, regenerate the bundle:
   `uv run python scripts/export_web_devices.py > devices.json`. Note that it currently
   exports PT2260 profiles only, so a new encoding needs a branch there plus a test.
-- Update the CLAUDE.md "Project Status" section.
+- Update the AGENTS.md "Project Status" section.

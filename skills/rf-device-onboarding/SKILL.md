@@ -49,7 +49,7 @@ Make a todo per phase. Don't skip the gates.
 | 5 | **Decode**: modulation family, timing, codes, address/command split | Hand decode cross-checked by a throwaway script |
 | 6 | **Write the profile** `devices/<device>.yaml` + tests | `uv run pytest` green |
 | 7 | **Transmit + SDR witness**: capture your own TX, compare to the remote | Byte-identical decode **and** the device reacts |
-| 8 | **Document** in `PROTOCOL.md`, update CLAUDE.md status | Another person could reproduce it from the doc |
+| 8 | **Document** in `PROTOCOL.md`, update AGENTS.md status | Another person could reproduce it from the doc |
 
 Commands and recipes for phases 2–5 are in [capture-and-decode.md](capture-and-decode.md).
 Profile schemas, adding a new encoding, and firmware limits for phases 6–7 are in
