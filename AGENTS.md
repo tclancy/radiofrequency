@@ -136,7 +136,7 @@ reading or assignments.
 
 ## Conventions
 
-- All work in `claude/` prefixed git branches
+- All work in `agents/` prefixed git branches
 - Raw captures go in `captures/` with descriptive filenames
 - Decoded protocols documented in `PROTOCOL.md`
 - Device YAML profiles go in `devices/`
